@@ -1,4 +1,4 @@
-import { CheckCircle2, MessageSquarePlus, Star, X } from 'lucide-react';
+{ CheckCircle2, MessageSquarePlus, Star, X } from 'lucide-react';
 import { FormEvent, useEffect, useState } from 'react';
 import { FeedbackCategory, FeedbackSubmission } from '../types/travel';
 
