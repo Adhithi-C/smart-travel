@@ -1,0 +1,6 @@
+{
+  "name": "SMART TRAVEL — Kozhikode",
+  "description": "A city-focused travel companion for Kozhikode, Kerala, featuring local heritage, beaches, Western Ghats escapes, Malabar food trails, shopping, and realistic INR budgeting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
